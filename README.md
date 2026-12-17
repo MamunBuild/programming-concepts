@@ -1,3 +1,10 @@
+# Programming Concepts
+
+
+
+## Repository Structure
+
+```text
 programming-concepts/
 │
 ├── C/
@@ -14,7 +21,6 @@ programming-concepts/
 │   ├── errors/
 │   ├── debugging/
 │   ├── problem-solving/
-│   ├── more/
 │   └── dsa/
 │       ├── searching/
 │       ├── sorting/
@@ -39,4 +45,4 @@ programming-concepts/
 │   └── objects/
 │
 └── README.md
-
+```
