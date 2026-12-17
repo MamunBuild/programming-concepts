@@ -8,19 +8,19 @@
 programming-concepts/
 │
 ├── C/
-│   ├── arrays/
-│   ├── strings/
-│   ├── user-input/
-│   ├── memory-address/
-│   ├── pointers/
-│   ├── functions/
-│   ├── files/
-│   ├── structures/
-│   ├── enums/
-│   ├── memory-management/
-│   ├── errors/
-│   ├── debugging/
-│   ├── problem-solving/
+│   ├── c-arrays/
+│   ├── c-strings/
+│   ├── c-user-input/
+│   ├── c-memory-address/
+│   ├── c-pointers/
+│   ├── c-functions/
+│   ├── c-files/
+│   ├── c-structures/
+│   ├── c-enums/
+│   ├── c-memory-management/
+│   ├── c-errors/
+│   ├── c-debugging/
+│   ├── c-problem-solving/
 │   └── dsa/
 │       ├── searching/
 │       ├── sorting/
