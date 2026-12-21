@@ -3,6 +3,8 @@
 int main() {
   int matrix[2][3] = { {1, 4, 2}, {3, 6, 8} };
 
+
+  // Loop through an array
   int i, j;
   for (i = 0; i < 2; i++) {
     for (j = 0; j < 3; j++) {
@@ -10,7 +12,7 @@ int main() {
     }
   }
 
-  char greetings[] = "Hello     World!";
+char greetings[] = "Hello     World!";
 printf("%s", greetings);
 printf("%s    %c%c \n", greetings, greetings[1], greetings[6]);
 
