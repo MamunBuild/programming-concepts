@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <string.h>
+#include <ctype.h>
 
 
 int main() {
@@ -42,7 +43,18 @@ char strr3[] = "Hello";
 
 printf("%d %d", strcmp(strr1, strr2), strcmp(strr1, strr3));
 
+//Character function
 
+char text[] = "Hello World";
+int letters = 0;
+
+for(i = 0; i < strlen(text); i++){
+  text[i]= toupper(text[i]);
+  if(isalpha(text[i])){
+    letters++;
+  }
+}
+ printf("\n%s \n%d", text, letters);
 
 
  
