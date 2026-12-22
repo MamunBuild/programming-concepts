@@ -1,4 +1,6 @@
 #include <stdio.h>
+#include <string.h>
+
 
 int main() {
   int matrix[2][3] = { {1, 4, 2}, {3, 6, 8} };
@@ -19,7 +21,7 @@ printf("%s    %c%c \n", greetings, greetings[1], greetings[6]);
 char grettings1[] ={'H', 'e', ' ', 'L', '\0'};
 printf("%s", grettings1);
 
-  char alphabet[26] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  char alphabet[27] = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
   printf("%zu\n", strlen(alphabet));   // 26
   printf("%zu\n", sizeof(alphabet));   // 27
 
@@ -31,7 +33,14 @@ strcat(str1, str2);
 printf("%s", str1);
 
 strcpy(str1, str2);
-printf("%s", str1);
+printf("%s\n", str1);
+
+// Comparing strings
+char strr1[] = "Hello";
+char strr2[] = "World!";
+char strr3[] = "Hello";
+
+printf("%d %d", strcmp(strr1, strr2), strcmp(strr1, strr3));
 
 
 
